@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alza Academy — Landing page</title>
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div style="font-family: Inter, system-ui, sans-serif; color: #050A35; background: #FFFFFF; min-height: 100%; position: relative">
+
+<!-- TOP BANNER -->
+<header style="position: sticky; top: 0; z-index: 20; background: #FFFFFF; border-bottom: 1px solid #E8EBF8">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 14px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+    <a href="#top" aria-label="Alza Academy home" style="display: flex; align-items: center; gap: 10px; text-decoration: none">
+      <img src="assets/logo.png" alt="" style="width: 40px; height: 35px; object-fit: contain">
+      <span style="font-family: 'Inter Tight', Inter, sans-serif; font-size: 22px; letter-spacing: -0.03em; line-height: 1"><span style="font-weight: 700; color: #050A35">alza</span><span style="font-weight: 400; color: #3A4AC0">academy</span></span>
+    </a>
+    <nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 4px" data-dropdown-panel>
+      <button class="menu-btn" data-dropdown="dd-offer" aria-expanded="false" aria-controls="dd-offer" style="font: inherit; font-weight: 600; font-size: 15px; color: #050A35; background: transparent; border: 0; border-radius: 999px; padding: 12px 18px; min-height: 44px; display: flex; align-items: center; gap: 8px; cursor: pointer">
+        [MENU: OFFERINGS]
+        <svg class="chev" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#3A4AC0" stroke-width="2" stroke-linecap="round"><path d="M2 4l4 4 4-4"></path></svg>
+      </button>
+      <button class="menu-btn" data-dropdown="dd-people" aria-expanded="false" aria-controls="dd-people" style="font: inherit; font-weight: 600; font-size: 15px; color: #050A35; background: transparent; border: 0; border-radius: 999px; padding: 12px 18px; min-height: 44px; display: flex; align-items: center; gap: 8px; cursor: pointer">
+        [MENU: PEOPLE &amp; EXPERTS]
+        <svg class="chev" aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="#3A4AC0" stroke-width="2" stroke-linecap="round"><path d="M2 4l4 4 4-4"></path></svg>
+      </button>
+      <a class="cta" href="#contact" style="margin-left: 8px; background: #3A4AC0; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 15px; border-radius: 999px; padding: 12px 22px; min-height: 44px; box-sizing: border-box; display: flex; align-items: center">[BANNER BUTTON]</a>
+    </nav>
+  </div>
+
+  <!-- DROPDOWN: OFFERINGS -->
+  <div id="dd-offer" data-dropdown-panel hidden style="position: absolute; left: 0; right: 0; top: 100%; background: #FFFFFF; border-bottom: 1px solid #E8EBF8; box-shadow: 0 24px 48px rgba(5,10,53,0.08)">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px">
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <p style="margin: 0 0 8px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3A4AC0">[GROUP HEADING 1]</p>
+        <a class="drop-link" href="class.html" style="text-decoration: none; color: #050A35; padding: 12px; border-radius: 12px; display: block"><span style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 17px; letter-spacing: -0.01em">[MODULE NAME]</span><span style="display: block; font-size: 14px; color: #5B6075; margin-top: 2px">[ONE-LINE DESCRIPTION]</span></a>
+        <a class="drop-link" href="class.html" style="text-decoration: none; color: #050A35; padding: 12px; border-radius: 12px; display: block"><span style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 17px; letter-spacing: -0.01em">[MODULE NAME]</span><span style="display: block; font-size: 14px; color: #5B6075; margin-top: 2px">[ONE-LINE DESCRIPTION]</span></a>
+        <a class="drop-link" href="class.html" style="text-decoration: none; color: #050A35; padding: 12px; border-radius: 12px; display: block"><span style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 17px; letter-spacing: -0.01em">[MODULE NAME]</span><span style="display: block; font-size: 14px; color: #5B6075; margin-top: 2px">[ONE-LINE DESCRIPTION]</span></a>
+      </div>
+      <div style="display: flex; flex-direction: column; gap: 4px">
+        <p style="margin: 0 0 8px 12px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3A4AC0">[GROUP HEADING 2]</p>
+        <a class="drop-link" href="class.html" style="text-decoration: none; color: #050A35; padding: 12px; border-radius: 12px; display: block"><span style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 17px; letter-spacing: -0.01em">[MODULE NAME]</span><span style="display: block; font-size: 14px; color: #5B6075; margin-top: 2px">[ONE-LINE DESCRIPTION]</span></a>
+        <a class="drop-link" href="class.html" style="text-decoration: none; color: #050A35; padding: 12px; border-radius: 12px; display: block"><span style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 17px; letter-spacing: -0.01em">[MODULE NAME]</span><span style="display: block; font-size: 14px; color: #5B6075; margin-top: 2px">[ONE-LINE DESCRIPTION]</span></a>
+        <a class="drop-link" href="class.html" style="text-decoration: none; color: #050A35; padding: 12px; border-radius: 12px; display: block"><span style="display: block; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 17px; letter-spacing: -0.01em">[MODULE NAME]</span><span style="display: block; font-size: 14px; color: #5B6075; margin-top: 2px">[ONE-LINE DESCRIPTION]</span></a>
+      </div>
+      <div style="background: #050A35; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; justify-content: space-between; gap: 16px">
+        <div>
+          <div style="width: 40px; height: 3px; background: #C9A24D; margin-bottom: 16px"></div>
+          <p style="margin: 0 0 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #6C7BE0">[HIGHLIGHT LABEL]</p>
+          <p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 20px; line-height: 1.3; letter-spacing: -0.02em; color: #FFFFFF">[FEATURED OFFERING OR SHORT NOTE]</p>
+        </div>
+        <a href="#" style="font-weight: 600; font-size: 15px; text-decoration: none; color: #C9D0F2">[LINK TEXT] →</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- DROPDOWN: PEOPLE & EXPERTS -->
+  <div id="dd-people" data-dropdown-panel hidden style="position: absolute; left: 0; right: 0; top: 100%; background: #FFFFFF; border-bottom: 1px solid #E8EBF8; box-shadow: 0 24px 48px rgba(5,10,53,0.08)">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-direction: column; gap: 20px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px">
+        <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3A4AC0">[GALLERY HEADING]</p>
+        <a href="#" style="font-weight: 600; font-size: 15px; text-decoration: none">[SEE ALL LINK] →</a>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 20px">
+        <a class="drop-link" href="#" style="text-decoration: none; color: #050A35; padding: 8px; border-radius: 16px; display: flex; flex-direction: column; gap: 10px">
+          <div style="width: 100%; aspect-ratio: 4 / 5; background: #E8EBF8; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #5B6075; font-size: 13px">Portrait</div>
+          <span style="font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 16px">[NAME]</span><span style="font-size: 13px; color: #5B6075; margin-top: -6px">[ROLE / EXPERTISE]</span>
+        </a>
+        <a class="drop-link" href="#" style="text-decoration: none; color: #050A35; padding: 8px; border-radius: 16px; display: flex; flex-direction: column; gap: 10px">
+          <div style="width: 100%; aspect-ratio: 4 / 5; background: #E8EBF8; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #5B6075; font-size: 13px">Portrait</div>
+          <span style="font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 16px">[NAME]</span><span style="font-size: 13px; color: #5B6075; margin-top: -6px">[ROLE / EXPERTISE]</span>
+        </a>
+        <a class="drop-link" href="#" style="text-decoration: none; color: #050A35; padding: 8px; border-radius: 16px; display: flex; flex-direction: column; gap: 10px">
+          <div style="width: 100%; aspect-ratio: 4 / 5; background: #E8EBF8; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #5B6075; font-size: 13px">Portrait</div>
+          <span style="font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 16px">[NAME]</span><span style="font-size: 13px; color: #5B6075; margin-top: -6px">[ROLE / EXPERTISE]</span>
+        </a>
+        <a class="drop-link" href="#" style="text-decoration: none; color: #050A35; padding: 8px; border-radius: 16px; display: flex; flex-direction: column; gap: 10px">
+          <div style="width: 100%; aspect-ratio: 4 / 5; background: #E8EBF8; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #5B6075; font-size: 13px">Portrait</div>
+          <span style="font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 16px">[NAME]</span><span style="font-size: 13px; color: #5B6075; margin-top: -6px">[ROLE / EXPERTISE]</span>
+        </a>
+        <a class="drop-link" href="#" style="text-decoration: none; color: #050A35; padding: 8px; border-radius: 16px; display: flex; flex-direction: column; gap: 10px">
+          <div style="width: 100%; aspect-ratio: 4 / 5; background: #E8EBF8; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #5B6075; font-size: 13px">Portrait</div>
+          <span style="font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 16px">[NAME]</span><span style="font-size: 13px; color: #5B6075; margin-top: -6px">[ROLE / EXPERTISE]</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section style="max-width: 1200px; margin: 0 auto; padding: 80px 32px 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+    <div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+      <p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3A4AC0">[KICKER]</p>
+      <h1 style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-size: 64px; line-height: 1.02; letter-spacing: -0.03em; font-weight: 600; color: #050A35">[HEADLINE HERE]</h1>
+      <p style="margin: 0; font-size: 19px; line-height: 1.6; color: #5B6075; max-width: 520px">[SUBHEADLINE — WHO WE ARE AND WHAT WE DO, IN ONE OR TWO LINES]</p>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px">
+        <span style="border: 1.5px solid #3A4AC0; color: #3A4AC0; border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 500">[CHIP]</span>
+        <span style="border: 1.5px solid #3A4AC0; color: #3A4AC0; border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 500">[CHIP]</span>
+        <span style="border: 1.5px solid #3A4AC0; color: #3A4AC0; border-radius: 999px; padding: 6px 14px; font-size: 14px; font-weight: 500">[CHIP]</span>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
+        <a class="cta" href="#" style="background: #3A4AC0; color: #FFFFFF; text-decoration: none; font-weight: 600; font-size: 16px; border-radius: 999px; padding: 16px 28px; min-height: 52px; box-sizing: border-box; display: flex; align-items: center">[PRIMARY BUTTON]</a>
+        <a class="ghost" href="#" style="background: #FFFFFF; color: #3A4AC0; border: 2px solid #3A4AC0; text-decoration: none; font-weight: 600; font-size: 16px; border-radius: 999px; padding: 14px 26px; min-height: 52px; box-sizing: border-box; display: flex; align-items: center">[SECONDARY BUTTON]</a>
+      </div>
+    </div>
+    <div style="flex: 1 1 400px; min-width: 0; max-width: 500px; aspect-ratio: 1 / 1; position: relative; background: #050A35; border-radius: 32px; overflow: hidden; display: flex; align-items: center; justify-content: center">
+      <img src="assets/symbol.png" alt="" aria-hidden="true" style="width: 70%; height: auto; display: block">
+      <div style="position: absolute; left: 36px; bottom: 32px; width: 48px; height: 3px; background: #C9A24D"></div>
+    </div>
+  </section>
+
+  <!-- WHO WE ARE / WHAT WE DO -->
+  <section style="background: #E8EBF8">
+    <div style="max-width: 1200px; margin: 0 auto; padding: 72px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+      <div style="background: #FFFFFF; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 40px; letter-spacing: -0.03em; line-height: 1; color: #3A4AC0">01</span>
+        <p style="margin: 8px 0 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3A4AC0">[LABEL: WHO WE ARE]</p>
+        <p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-size: 24px; font-weight: 600; line-height: 1.3; letter-spacing: -0.02em">[SHORT STATEMENT]</p>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5B6075">[ONE OR TWO SUPPORTING SENTENCES]</p>
+      </div>
+      <div style="background: #FFFFFF; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Inter Tight', Inter, sans-serif; font-weight: 600; font-size: 40px; letter-spacing: -0.03em; line-height: 1; color: #3A4AC0">02</span>
+        <p style="margin: 8px 0 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #3A4AC0">[LABEL: WHAT WE DO]</p>
+        <p style="margin: 0; font-family: 'Inter Tight', Inter, sans-serif; font-size: 24px; font-weight: 600; line-height: 1.3; letter-spacing: -0.02em">[SHORT STATEMENT]</p>
+        <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #5B6075">[ONE OR TWO SUPPORTING SENTENCES]</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer id="contact" style="background: #050A35; color: #FFFFFF">
+  <div style="max-width: 1200px; margin: 0 auto; padding: 40px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px">
+      <div style="display: flex; align-items: center; gap: 10px">
+        <img src="assets/logo-dark.png" alt="" style="width: 36px; height: 31px; object-fit: contain">
+        <span style="font-family: 'Inter Tight', Inter, sans-serif; font-size: 20px; letter-spacing: -0.03em; line-height: 1"><span style="font-weight: 700; color: #FFFFFF">alza</span><span style="font-weight: 400; color: #C9D0F2">academy</span></span>
+      </div>
+      <span style="font-size: 14px; color: #C9D0F2">[FOOTER LINE / COPYRIGHT]</span>
+    </div>
+    <div style="display: flex; flex-wrap: wrap; gap: 24px; font-size: 14px">
+      <a class="foot-link" href="#" style="color: #C9D0F2; text-decoration: none">[www.yourwebsite.com]</a>
+      <a class="foot-link" href="#" style="color: #C9D0F2; text-decoration: none">[hello@yourcompany.com]</a>
+      <a class="foot-link" href="#" style="color: #C9D0F2; text-decoration: none">[TERMS]</a>
+      <a class="foot-link" href="#" style="color: #C9D0F2; text-decoration: none">[PRIVACY POLICY]</a>
+    </div>
+  </div>
+</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

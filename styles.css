@@ -1,0 +1,16 @@
+body{margin:0;background:#FFFFFF}
+a{color:#3A4AC0}a:hover{color:#0D1984}
+.menu-btn:hover{background:#E8EBF8 !important}
+.menu-btn[aria-expanded="true"]{background:#E8EBF8 !important}
+.drop-link:hover{background:#E8EBF8}
+.cta:hover{background:#0D1984 !important}
+.ghost:hover{background:#E8EBF8 !important}
+.row-btn:hover{background:#D9DEF3 !important}
+.foot-link:hover{color:#FFFFFF !important}
+.light-cta:hover{background:#E8EBF8 !important}
+[hidden]{display:none !important}
+.chev{transition:transform .2s}
+[aria-expanded="true"] .chev{transform:rotate(180deg)}
+@media (max-width:640px){
+  h1{font-size:44px !important}
+}
